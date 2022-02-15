@@ -1,0 +1,1 @@
+Pakistan, [PIFRA](https://pifraslip.pk), and payslips! Yes, you heard those three words right together. It is a piece of surprising news for all the government employees concerning payslips. The Pakistani government made this website for the ease of government employees. Automatically, the payslips of the government employees will be sent to them.
