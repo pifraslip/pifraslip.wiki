@@ -1,2 +1,1 @@
-By this website, you can get your salary slips in your home without any hassle. It was quite challenging to get the payslips before; you had to stand for hours and hours in long ques. PIFRA has made it easier for government employees, teachers, doctors, clerks, including officers and all other government employees, every month, they will get the salary slip in their email box.
-However, if you don’t know how to get your payslip online, you will get all the information about and payslip in your email and how to get yourself registered on this website here.
+FABS was initiated and established under Government of Pakistan and World Bank-funded Project to Improve Financial Reporting & Auditing(PIFRA).
